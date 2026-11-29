@@ -45,6 +45,16 @@ const ParallaxImage = ({
 export default function FashionShowsPage() {
   const fashionWork = [
     {
+      title: "Power Creator Awards 2026 – Food & Travel Edition",
+      role: "Featured Host & Presenter",
+      date: "Coming Soon",
+      location: "Times Entertainment (ETimes & Times of India)",
+      desc: "Haute Services Founder Maneesh Baheti features in the announcement of the Power Creator Awards 2026 – Food & Travel Edition, billed as the biggest celebration of food and travel creators.",
+      highlights: "Food & Travel Creators",
+      tag: "Awards",
+      image: "/news/power-creator-awards-2026.jpg",
+    },
+    {
       title: "AWIGNA Flagship Store Launch",
       role: "Strategic Marketing & Brand Collaboration",
       date: "24 Sep 2026",

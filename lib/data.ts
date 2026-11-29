@@ -10,6 +10,24 @@ export interface MediaItem {
 
 export const mediaCoverage: MediaItem[] = [
     {
+        source: "Spotlight World Magazine",
+        date: "November 2026",
+        title: "Spotlight Icons: Manish (Maneesh) Kumar Baheti, Founder, S.A.A.G.",
+        description: "Spotlight World Magazine features Manish (Maneesh) Kumar Baheti, Founder of S.A.A.G. (South Asian Association for Gastronomy), in its ‘Spotlight Icons’ series.",
+        image: "/news/spotlight-world-icons.jpg",
+        link: "https://www.instagram.com/p/DgHUbDwyOw-/",
+        category: 'Press'
+    },
+    {
+        source: "ETimes & Times of India",
+        date: "November 2026",
+        title: "Power Creator Awards 2026 – Food & Travel Edition: Coming Soon",
+        description: "Maneesh Baheti features in the announcement of the Power Creator Awards 2026 – Food & Travel Edition by Times Entertainment, billed as the biggest celebration of food and travel creators. He has presented the Power Creator Travel Awards since 2024.",
+        image: "/news/power-creator-awards-2026.jpg",
+        link: "https://www.instagram.com/p/DgKeljSvKOA/",
+        category: 'Award'
+    },
+    {
         source: "Business News Week",
         date: "October 20, 2026",
         title: "India Art Meet Hosts a Prelude to Their Upcoming Show at the Historic NGMA Mumbai",
