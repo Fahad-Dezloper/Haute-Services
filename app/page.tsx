@@ -32,6 +32,10 @@ type GalleryMoment = {
 
 const uptodateGallery: GalleryMoment[] = [
   {
+    src: "/uptodate/form-and-formless-bikaner-house.jpg",
+    alt: "Newspaper snapshots feature 'Exploring art beyond the visible' on the Form and Formless exhibition at Bikaner House, including Manish Kumar Baheti",
+  },
+  {
     src: "/uptodate/india-art-meet-inauguration.png",
     alt: "Invitation to the Inauguration of India Art Meet 2026 by curator Maneesh Baheti, Haute Services, on 23 October 2026 at P L Deshpande Maharashtra Kala Academy, Mumbai",
   },

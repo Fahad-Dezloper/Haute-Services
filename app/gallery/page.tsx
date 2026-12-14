@@ -17,6 +17,10 @@ type GalleryImage = {
 const galleryImages = {
   newspaper: [
     {
+      src: "/gallery/newspaper/form-and-formless-bikaner-house.jpg",
+      alt: "Newspaper snapshots feature 'Exploring art beyond the visible' on the Form and Formless exhibition at Bikaner House, including Manish Kumar Baheti",
+    },
+    {
       src: "/gallery/newspaper/warpaint-baheti.jpg",
       alt: "Warpaint Journal feature on Maneesh Baheti, Founder & Managing Director of Haute Services, recognized among India's leading luxury professionals shaping the country's luxury landscape",
     },
